@@ -21,7 +21,7 @@ This repository presents the structural design and documentation of a five-story
 
 ## Academic Information
 **Project
-Title**: Construction of a Five-Story Residential Building Showing Detailed Design, Drawings, and Estimatior
+Title**: Construction of a Five-Story Residential Building Showing Detailed Design, Drawings, and Estimation
 
 **Institution**: Chittagong Polytechnic Institute
 
